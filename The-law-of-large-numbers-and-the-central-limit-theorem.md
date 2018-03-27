@@ -1,3 +1,4 @@
+[Previous](https://github.com/nglthu/DataMiningMachineLearning)
 # The law of large numbers:
 ## Definition:
 It is about the mean of the sampling distribution. If the sample size is larger, the mean of sampling distribution becomes more and forwarding more to the expectation (Yakir, 2011, Chapter 7, p.125).
@@ -37,3 +38,4 @@ Central Normal Theorem extracted from Figure 7.3 (Yakir, 2011, chapter7, p.127) 
 **Reference:**
 Yakir, B. (2011). Introduction to statistical thinking (with r, without calculus). The Hebrew University.
 
+[Previous](https://github.com/nglthu/DataMiningMachineLearning)
